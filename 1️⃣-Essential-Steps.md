@@ -99,6 +99,11 @@ Add your favicons to `static/favicons`. Anatole currently employs the following 
 - `favicon-32x32.png`
 - `apple-touch-icon.png` (resolution should be 180x180)
 
+Configure the path to the favicons as follows.
+```toml
+[params]
+favicon = "favicons/"
+```
 ## Setting up the Navigation Items
 
 Non-content entries can be added right from the `config.toml` file.
